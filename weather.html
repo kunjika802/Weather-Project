@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly - Weather App</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="header">
+            <a href="#" class="logo">
+                <span class="sun-icon">☼</span> Weatherly
+            </a>
+            <p class="tagline">A little sunshine, wherever you are.</p>
+        </header>
+
+        <section class="search-section">
+            <h1>Discover your weather</h1>
+            <p>Find out what's happening in your city today.</p>
+
+            <form action="" id="form" class="search-form">
+                <label for="city" class="visually-hidden">Enter your city</label>
+                <span class="search-icon" aria-hidden="true">⌕</span>
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Search city, country or town..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="submitBtn">Search</button>
+            </form>
+        </section>
+
+        <div id="weather" aria-live="polite">
+            <div class="welcome-message">
+                <span class="welcome-icon">☀</span>
+                <h2>Where would you like to go?</h2>
+                <p>Search for a city to discover its weather.</p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Made with ☼ by Weatherly</p>
+            <p>Weather and air quality powered by Open-Meteo.</p>
+        </footer>
+
+    </main>
+
+    <script src="weather.js"></script>
+</body>
+</html>
